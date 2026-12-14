@@ -1,0 +1,9 @@
+{
+  "source_kind": "local audit derivative",
+  "functions": [
+    "_memory_rerank_debug_values",
+    "_decay_schedule_target"
+  ],
+  "source_modified": false,
+  "note": "Local source paths and private audit identifiers omitted. Verify rights before release."
+}
